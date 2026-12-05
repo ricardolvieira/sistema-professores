@@ -1,6 +1,6 @@
 # Decisões de Design — Sistema de Professores de Estudo
 
-> **Versão 8.13** · 2026-10-22 · artefato **estável** (D14/D17). Alterações desde a v8.12: **D28 emendado (M18)** — no regime do Project-mãe, o ponto de restauração pode ser o **commit** da versão anterior, desde que conferido contra a base; tabela dos dois regimes e o parágrafo *Os dois papéis da cópia anterior* reescritos, verbete do glossário junto. **D26 emendado** na fronteira — a correção de arquivo vivo de Project-filho feita **no ateliê** passa pelo script (`entrega-de-artefato` 1.4, modo `--carimbo`). Nenhuma decisão nova.
+> **Versão 8.14** · 2026-12-05 · artefato **estável** (D14/D17). Alterações desde a v8.13: **D16 emendado** — o teste da portabilidade ganha o segundo corte, **estável × volátil**: estado que muda a cada tarefa (tarefa vigente da meta, se a sessão tem bateria) não mora no prompt de estado; o aluno o declara na abertura, a partir do plano da meta (fricção 65). Nenhuma decisão nova.
  
 > Registro do **que** foi decidido e **por quê**. Serve para o meta-trabalho (melhorar skills e prompts) não virar arqueologia de conversa. Quando bater a dúvida "por que é assim?", a resposta está aqui.
  
@@ -152,6 +152,8 @@ Fluxo completo: sessão → fechamento grava no caderno → reincidência consol
 **Por quê:** o risco real nunca foi volume, foi **deriva por duplicação**. O v2.0 do prompt de Contabilidade tinha três ecos (justificativa do aluno, diagnóstico-como-hipótese, proibição de material pré-mastigado) — todos já escritos por extenso nas skills. Convertidos em ponteiro, o prompt encolheu como *consequência* da regra certa, não como meta.
 
 **Fronteira:** ponteiro não é vago. "Siga a `resolucao-questoes`" sozinho é fraco; "siga o protocolo de input da `resolucao-questoes`" nomeia o gancho e dispara a skill certa. Nomear o protocolo é ponteiro; explicar como ele funciona é eco.
+
+**Emenda (2026-12-05, v8.14) — estado estável × estado volátil:** o teste da portabilidade separa inteligência de estado, mas não separa o estado que dura do que muda a cada tarefa. Onde o item 2 diz *só faz sentido aqui → é estado → prompt*, leia-se: só faz sentido aqui **e dura enquanto o Project durar** (dial, bancas-alvo, nome do caderno, escopo, fonte primária) → prompt. O estado que muda **a cada tarefa da meta** — qual tarefa está em curso, aula e páginas, se a sessão tem bateria — **não entra no prompt**: o aluno o declara na abertura da sessão, a partir do plano da meta (gerado pela `extracao-plano-meta`), e o professor pergunta se ele não vier. **Por quê:** prompt com tarefa vigente envelhece na tarefa seguinte, e o professor passa a obedecer a um estado fantasma — o mesmo defeito do eco, só que com dado em vez de regra. A deriva apareceu em seis prompts de uma vez (fricção 65), um deles dando ordem já cumprida que, lida ao pé da letra, apagaria o registro de sessões do caderno. **Fronteira:** o plano da meta não vira quarto arquivo vivo (D24) nem skill — skill é estável (D14) e não guarda qual tarefa está em curso; a abertura e o fechamento da sessão continuam da `analise-desempenho`.
 
 ### D17 — O documento de decisões é estável; o backlog é vivo
 
