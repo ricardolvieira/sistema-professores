@@ -1,6 +1,6 @@
 # Caderno de Direito Constitucional
 
-> **Última atualização:** 2026-12-04 · **Travamentos:** T8 · **Erros:** E33 · **Linhas no dossiê:** 31 · **Erratas:** F1 · **Cartões:** 53 (em `flashcards-direito-constitucional.csv`) · **Sessões:** 1 teoria / 2 bateria / 1 mista
+> **Última atualização:** 2026-12-04 · **Travamentos:** T8 · **Erros:** E33 · **Linhas no dossiê:** 31 (2.1) + 6 regras consolidadas (2.2) · **Erratas:** F1 · **Cartões:** 53 (em `flashcards-direito-constitucional.csv`) · **Sessões:** 1 teoria / 2 bateria / 1 mista
 
 > Arquivo **vivo** do Project-filho (D14/D25). Quatro naturezas: onde **eu travo** estudando (eixo conteúdo), o que **eu erro** resolvendo (eixo questão), o que **a banca** faz (dossiê) e onde **a fonte** erra (errata).
 >
