@@ -25,7 +25,7 @@ registrada, **aponte isso explicitamente em vez de seguir calado**.
 
 | Pasta | O que guarda |
 |---|---|
-| `atelie/` | decisões, backlog, mapa do sistema, template do caderno |
+| `atelie/` | decisões, backlog, mapa do sistema (e diagrama em PDF), template do caderno, notas de melhoria originais |
 | `skills/<nome>/` | `SKILL.md` e `scripts/` de cada skill, mais o pacote `<nome>.skill` da versão entregue |
 | `professores/<disciplina>/` | prompt de estado, caderno, flashcards, notas de melhoria; handoffs de sessão (`handoff-<assunto>.md`), que não sobem para a base |
 

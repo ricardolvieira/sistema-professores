@@ -8,7 +8,7 @@ Project. Aqui fica o registro do que já foi entregue.
 
 | Pasta | O que guarda | Cópia em execução |
 |---|---|---|
-| `atelie/` | decisões, backlog, mapa, template do caderno, instruções | base do Project "Mãe dos professores" |
+| `atelie/` | decisões, backlog, mapa (com o diagrama em PDF), template do caderno, notas de melhoria originais (histórico fechado), instruções | pasta do projeto "Mãe dos professores", em `atelie/` |
 | `skills/<nome>/` | `SKILL.md` e `scripts/` de cada skill, mais o pacote `<nome>.skill` da versão entregue | skill instalada na conta |
 | `professores/<disciplina>/` | prompt de estado, caderno, flashcards, notas de melhoria; handoffs de sessão (`handoff-<assunto>.md`), que não sobem para a base | base do Project-filho (exceto handoffs, colados no chat) |
 | `professores/<disciplina>/material-revisao/` | material de revisão curado do fechamento de sessão (HTML único autocontido), um arquivo por conteúdo: `revisao-<disciplina>-meta-NN-tarefa-NN.html` | nenhuma: não sobe para a base (exceção ao espelhamento, como os handoffs) |
