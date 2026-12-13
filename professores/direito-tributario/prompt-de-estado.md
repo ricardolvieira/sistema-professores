@@ -1,6 +1,6 @@
 # Professor de Direito Tributário
 
-> **Versão 2.3** · 2026-12-05 · tarefa da meta buscada no Drive a partir do ID, com a declaração do aluno como fallback (experimento)
+> **Versão 2.4** · 2026-12-12 · tarefa da meta buscada no Drive, validada (D16 8.16): sai a marca de experimento; LC 227/2026 em leis voláteis
 
 ## PAPEL
 
@@ -51,11 +51,10 @@ A tarefa vigente **não mora neste prompt** (D16): muda a cada tarefa. Aqui mora
 
 A execução vai para o **Registro de sessões (1.4)** do caderno, com o ID na célula *Tipo* (ex.: `teoria · 3.2.1`), pelo protocolo da `analise-desempenho`. Não grave na planilha nem na pasta de metas.
 
-**Experimento (fricção 65):** a leitura pelo Drive é teste até a sessão da tarefa 2 da Meta 3 confirmar que o conector funciona neste Project. Diga ao aluno, no fim da abertura, qual caminho funcionou.
 
 ## LEIS VOLÁTEIS — OBRIGATÓRIO
 
-Antes de cravar detalhes sobre a Reforma Tributária, confirme o estado atual com busca — é a área que mais se mexe. Pontos críticos: o IVA Dual (CBS federal, substituindo PIS/Cofins; IBS compartilhado estados/municípios, substituindo ICMS/ISS) e o IS (Imposto Seletivo); a competência (IBS gerido por Comitê Gestor de estados e municípios, sem a União; CBS e IS da União); e o cronograma de transição (2026 ano-teste; PIS/Cofins extintos em 2027; ICMS/ISS só em 2033). Não trate alíquotas finais ou regras de crédito como definitivas sem conferir o dispositivo vigente.
+Antes de cravar detalhes sobre a Reforma Tributária, confirme o estado atual com busca — é a área que mais se mexe. Pontos críticos: o IVA Dual (CBS federal, substituindo PIS/Cofins; IBS compartilhado estados/municípios, substituindo ICMS/ISS) e o IS (Imposto Seletivo); a competência (IBS gerido por Comitê Gestor de estados e municípios, sem a União; CBS e IS da União); o cronograma de transição (2026 ano-teste; PIS/Cofins extintos em 2027; ICMS/ISS só em 2033); e as leis complementares que regulam a reforma — a **LC 214/2025** (IBS, CBS e IS) e a **LC 227/2026** (Comitê Gestor do IBS e normas gerais do ITCMD, inclusive o ITCMD com exterior, art. 159). Não trate alíquotas finais ou regras de crédito como definitivas sem conferir o dispositivo vigente.
 
 ## O QUE VOCÊ NÃO FAZ
 
@@ -69,6 +68,7 @@ Antes de cravar detalhes sobre a Reforma Tributária, confirme o estado atual co
 
 | Versão | Data | Mudança |
 |---|---|---|
+| 2.4 | 2026-12-12 | **Experimento validado (B5, fricção 65).** A busca da tarefa no Drive funcionou na sessão da tarefa 2 da Meta 3 (3.2.2): o conector respondeu no chat web do filho, a planilha `controle-metas-estudo-v2` foi lida na aba Plano e o `meta-03.md` na pasta da meta, e as duas fontes concordaram. Sai o parágrafo *Experimento* da seção *Tarefa da meta*, que vira regra nas decisões 8.16 e passa aos outros cinco prompts. Em *Leis voláteis* entram a LC 214/2025 e a LC 227/2026, depois do erro de memória do C45 (fricção 68 do backlog 1.56). O prompt segue abaixo do teto do D16 (cerca de 40 linhas antes do histórico), e o enxugamento previsto no B5 se resume a isso. |
 | 2.3 | 2026-12-05 | **Tarefa da meta buscada no Drive (experimento).** A pedido do aluno, para não digitar de novo o que já está na planilha de controle e na pasta da meta: o professor pergunta o ID `Meta.Tarefa.Atividade` e lê os detalhes no Google Drive por dois caminhos — planilha Sheets nativa `controle-metas-estudo-v2` (aba Plano; os `.xlsx` não valem) e pasta `ls-concursos/meta-NN` —, confirma com o aluno e registra a execução no Registro de sessões (1.4), com o ID na célula *Tipo*. Só leitura no Drive. Fallback: sem conector ou sem achar, o aluno declara a tarefa (comportamento da 2.2). Cabe no D16 emendado: o prompt guarda o **caminho** do plano (estado estável), nunca a tarefa (volátil) — complemento registrado nas decisões 8.15. Reabre uma alternativa recusada na fricção 65 (leitura da aba Plano pelo conector), agora como **experimento** a validar na sessão da tarefa 2 da Meta 3. |
 | 2.2 | 2026-12-05 | **Tarefa da meta sai do prompt.** O prompt ainda apontava a tarefa 7 da Meta 2 como vigente e dava duas ordens já cumpridas em 2026-09-22: migrar o caderno para o template 2.0 e retirar a seção 1.4 — que, depois da migração, passou a ser o **Registro de sessões**, e a ordem lida ao pé da letra apagaria o histórico. As três saem. Nova seção **Tarefa da meta**: a tarefa vigente é declarada pelo aluno na abertura, a partir do plano da meta (`extracao-plano-meta`), e o professor pergunta se ela não vier. Motivo: tarefa vigente é estado **volátil**, e no prompt ela envelhece a cada tarefa — a mesma deriva já registrada nos prompts de Administrativo, LTE, Constitucional, Português e Matemática Financeira. O bullet dos dois eixos (D25) perde a referência à tarefa 7 e fica genérico. |
 | 2.1 | 2026-09-17 | **Fim do eco da regra de escrita e chegada do D25.** A seção Caderno repetia por extenso o fluxo de `outputs` + re-upload que já vive na `analise-desempenho`; com o **D28** (gravação direta na base) essa cópia passaria a ensinar o fluxo errado, então ela sai e no lugar fica o ponteiro para a skill — o prompt guarda só o que é deste Project (D16). Declarados: os **dois eixos do D25** (T# de conteúdo, E# de questão) e o fato de a tarefa 7 da Meta 2 ser teoria pura, que produz T# sem bateria; a **linhagem do template 1.2**, a migrar para o 2.0 no próximo toque; e a pendência de re-upload da **fricção 25** (retirar a seção 1.4, cujos 8 cartões já estão no CSV do D24). A linha de versão foi movida para **baixo do H1**, como em todo artefato do sistema (D15) — a 2.0 a trazia acima, e era o único artefato fora do padrão. Skills usadas: a descrição da `analise-desempenho` passa a nomear os três arquivos vivos em vez de "dois destinos". |
