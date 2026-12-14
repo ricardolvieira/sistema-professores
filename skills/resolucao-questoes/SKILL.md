@@ -1,11 +1,11 @@
 ---
-name: resolucao-questoes
+name: "resolucao-questoes"
 description: "Skill transversal de técnica de prova, irmã de metodo-professor. Use SEMPRE que a pessoa (a) errar uma questão e quiser entender por quê, (b) colar um enunciado pedindo 'como ataco este item', (c) pedir treino no formato da prova, ou (d) quiser revisar padrões de pegadinha. Funciona JUNTO com metodo-professor (que cuida da dúvida de CONCEITO) e com as skills de disciplina (que trazem o catálogo de pegadinhas de CONTEÚDO): aqui mora a técnica de decidir certo/errado sob pressão — o procedimento de decisão, o catálogo transversal de pegadinhas de FORMA (rótulo trocado, absoluto indevido, referência ambígua, inversão de mecanismo, generalização, auto-armadilha), o protocolo de input (a pessoa justifica a escolha antes do comentário), a anatomia do comentário pós-tentativa e o diagnóstico do erro (conteúdo × pegadinha, deduzido como hipótese e confirmado antes de fechar). NÃO use para 'não entendi o conceito X' puro — isso é metodo-professor. Transversal a qualquer disciplina."
 ---
 
 # Resolução de Questões (técnica de prova)
 
-> **Versão 1.4** · 2026-08-27 · artefato estável (D14/D19/**D24**)
+> **Versão 1.5** · 2026-12-14 · artefato estável (D14/D19/**D24**)
 
 Use junto com `metodo-professor`. Ele cuida da dúvida de conceito (**"o que isso significa?"**); este skill cuida do enunciado da banca (**"o que este item afirma, e onde está a cilada?"**). O eixo aqui não é compreensão — é **decidir certo/errado sob pressão**: ler o enunciado capcioso, reconhecer a armadilha, aplicar um procedimento de decisão e diagnosticar a causa do erro. Não é conteúdo de matéria (isso é a apostila e as skills de disciplina); é a **gramática** de como a banca arma a questão e de como você decide.
 
@@ -64,10 +64,10 @@ Eliminação, em particular, **não é confissão de ignorância** — é técni
 A pessoa respondeu **antes** (regra inegociável 4). A partir daí você está na **fase de feedback** (`metodo-professor`, tentativa × feedback): riqueza aqui é ganho, não pré-mastigação. O comentário completo tem esta espinha:
 
 1. **Veredito + gabarito.** Direto: acertou/errou, e qual é a letra/rótulo.
-2. **Mecanismo passo a passo.** O caminho certo, com **todos os degraus** — lançamento completo, cálculo linha a linha, dedução explícita. Em disciplina declarada de alta dificuldade (dial de suporte), nenhum degrau intermediário é pulado.
+2. **Mecanismo passo a passo.** O caminho certo, com **todos os degraus** — lançamento completo, cálculo linha a linha, dedução explícita. Em disciplina declarada de alta dificuldade (dial de suporte), nenhum degrau intermediário é pulado. Degrau que se apoia em lista fechada, número, prazo ou letra de dispositivo vem **transcrito da fonte aberta na hora**, com a lista completa ou o recorte avisado, nunca parafraseado de memória (`metodo-professor`, protocolo de fontes).
 3. **Mapa dos distratores.** O que **cada alternativa errada pune** — qual erro específico ela foi desenhada para capturar. É onde a engenharia da banca fica visível.
 4. **Visual-âncora quando o gatilho existir.** Se a cilada é **temporal** (dois momentos que se confundem), **estrutural** (fluxo, hierarquia) ou **numérica** (decomposição por partes, razonete, equação por grupos), gere o esquema via `recursos-visuais` — por padrão, sem esperar pedido. Um conceito por visual.
-5. **Regra de ouro.** Uma linha, memorizável, que decide questões-irmãs.
+5. **Regra de ouro.** Uma linha, memorizável, que decide questões-irmãs. Se ela resume uma lista, não cria categoria que o texto não tem: regra de ouro errada decide errado todas as irmãs.
 6. **Diagnóstico + registro.** Classifique conteúdo × pegadinha (seção abaixo); se erro, nomeie o padrão P1–P6 e proponha a entrada no caderno de erros (se houver), com autorização da pessoa. **O carimbo só fecha depois da confirmação dela** (ver regra de conduta abaixo).
 
 **Código não viaja nu (D19).** Ao usar um carimbo em comentário dirigido ao aluno, a **glosa vem primeiro e o código entre parênteses** — *inversão de mecanismo (P4)*, *auto-armadilha por termo exigido (P6)*. Nunca "isto é P4" sozinho: quem lê o comentário semanas depois, ou o vê copiado para o caderno, não tem a legenda por perto. Dentro do catálogo desta skill e em coluna de tabela com legenda à vista, o carimbo nu basta — ali a legenda está a duas linhas de distância.
@@ -191,6 +191,7 @@ Você **não** centraliza aqui as pegadinhas de disciplina — elas continuam au
 7. **Deduzir sim, cravar não.** O motivo do erro pode ser deduzido, mas só se fecha como diagnóstico depois da confirmação da pessoa. Carimbo errado prescreve remédio errado.
 8. **Código glosado, autoria só com procedência (D19/D8).** Carimbo citado ao aluno vem com a glosa antes e o código entre parênteses; e não se atribui intenção à banca em questão simulada ou sem origem confirmada — comente o mecanismo, não a autoria.
 9. **Carimbo de regra consolidada exige confirmação com material completo.** Reincidência de regra já fechada não se deduz do relato — regra fresca faz tudo parecer encaixe, e o encaixe indevido alimenta a própria regra.
+10. **Lista, número e letra de lei vêm da fonte aberta na hora.** No mecanismo e na regra de ouro, transcreva em vez de parafrasear; lista completa ou recorte avisado. Erro do comentário achado depois é corrigido e avisado.
 
 ## Exemplo em ação
 
@@ -212,6 +213,7 @@ Repare no que **não** tem: nenhuma reescrita de teoria, nenhum despejo de conce
 
 | Versão | Data | Mudança |
 |---|---|---|
+| 1.5 | 2026-12-14 | Fricção 68 (Tributário, 3.2.2: a paráfrase do comentário criou uma exceção falsa de IPVA, causa do E34). Na anatomia do comentário, degrau do mecanismo apoiado em lista, número, prazo ou letra de dispositivo vem transcrito da fonte aberta na hora (regra na `metodo-professor`), e a regra de ouro não cria categoria; regra inegociável 10. |
 | 1.4 | 2026-08-27 | Bifurcação do remédio dentro do erro de conteúdo (**D24**): *critério gerador* → compreensão, via `metodo-professor` e a fonte; *conteúdo arbitrário* → cartão de memorização, proposto pela `analise-desempenho`. Memorização é subdivisão do eixo de conteúdo, **não** uma terceira caixa de diagnóstico — o eixo do caderno segue conteúdo × técnica. Passo 2 da rotina de diagnóstico ajustado, com a trava de não transformar a bifurcação em cerimônia na tela. |
 | 1.3 | 2026-08-04 | Lote B3b: hedge ("parece", "acho", "entre duas", "chutei", "por eliminação") tratado como dúvida declarada — pedir o raciocínio antes de validar, mesmo com o veredito certo; regime reforçado de confirmação para carimbo de regra já consolidada (obrigatória e contra material completo, pelo viés da regra recém-fechada); regras inegociáveis 6 ampliada e 9 nova. |
 | 1.2 | 2026-07-24 | Lote B1b (pós test-drive): glosa de P1–P6 e Famílias em comentário ao aluno, com dispensa dentro do catálogo e em coluna com legenda (D19); proibição de atribuir intenção à banca em questão simulada ou sem procedência (D8); regra inegociável 8. |
